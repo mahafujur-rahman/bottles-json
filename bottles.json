@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "AquaFresh",
+    "type": "Plastic",
+    "capacity_ml": 500,
+    "color": "Blue",
+    "price": 1.2
+  },
+  {
+    "id": 2,
+    "name": "HydroMax",
+    "type": "Stainless Steel",
+    "capacity_ml": 750,
+    "color": "Silver",
+    "price": 5.5
+  },
+  {
+    "id": 3,
+    "name": "EcoSip",
+    "type": "Glass",
+    "capacity_ml": 1000,
+    "color": "Transparent",
+    "price": 3.0
+  },
+  {
+    "id": 4,
+    "name": "ThermaCool",
+    "type": "Insulated",
+    "capacity_ml": 600,
+    "color": "Black",
+    "price": 7.8
+  },
+  {
+    "id": 5,
+    "name": "CrystalClear",
+    "type": "Glass",
+    "capacity_ml": 500,
+    "color": "Clear",
+    "price": 2.5
+  },
+  {
+    "id": 6,
+    "name": "SportyFlow",
+    "type": "Plastic",
+    "capacity_ml": 800,
+    "color": "Red",
+    "price": 1.8
+  },
+  {
+    "id": 7,
+    "name": "PureSteel",
+    "type": "Stainless Steel",
+    "capacity_ml": 1200,
+    "color": "Grey",
+    "price": 6.2
+  },
+  {
+    "id": 8,
+    "name": "ChillMate",
+    "type": "Insulated",
+    "capacity_ml": 1000,
+    "color": "White",
+    "price": 9.0
+  },
+  {
+    "id": 9,
+    "name": "MiniSipper",
+    "type": "Plastic",
+    "capacity_ml": 300,
+    "color": "Green",
+    "price": 0.9
+  },
+  {
+    "id": 10,
+    "name": "AquaElite",
+    "type": "Glass",
+    "capacity_ml": 1500,
+    "color": "Transparent Blue",
+    "price": 4.5
+  }
+]
